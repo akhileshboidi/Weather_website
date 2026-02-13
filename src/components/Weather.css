@@ -1,0 +1,105 @@
+.weather{
+    place-self: center;
+    padding: 40px 35px;
+    border-radius: 20px;
+    background-image: linear-gradient(135deg , #e2d4ff , #500ae4);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    min-width: 320px;
+    max-width: 380px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ================= SEARCH BAR ================= */
+
+.searchbar{
+    display: flex;
+    align-items: center;
+    gap:12px;
+    width:100%;
+}
+
+.searchbar input{
+    flex:1;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    padding-left: 20px;
+    color: #626262;
+    background: #ebfffc;
+    font-size: 18px;
+}
+
+.searchbar img {
+    width : 50px;
+    padding: 14px;
+    border-radius: 50%;
+    background: #ebffcc;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.searchbar img:hover{
+    transform: scale(1.05);
+}
+
+/* ================= WEATHER ICON ================= */
+
+.weather-icon{
+    width:150px;
+    margin: 30px 0;
+}
+
+/* ================= TEXT ================= */
+
+.temperature{
+    color:#fff;
+    font-size:72px;
+    line-height:1;
+    font-weight:600;
+    margin-bottom:5px;
+    text-align:center;
+}
+
+.location{
+    color:#fff;
+    font-size:34px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* ================= BOTTOM WEATHER DATA ================= */
+
+.weather-data{
+    width:100%;
+    margin-top:30px;
+    color:#fff;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.weather-data .col{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:20px;
+}
+
+.weather-data .col span{
+    display:block;
+    font-size:14px;
+    opacity:0.8;
+}
+
+.weather-data .col img{
+    width:28px;
+}
